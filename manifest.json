@@ -1,14 +1,20 @@
 {
   "name": "Tiny Explorers",
   "short_name": "Tiny Explorers",
-  "description": "A kid-friendly learning app for toddlers - animals, colors, numbers, and shapes.",
+  "id": "./",
+  "lang": "en",
+  "dir": "ltr",
+  "description": "Learning and real-world scavenger hunts for kids aged 3–8. No ads, no tracking: photos stay on your device.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#FFF9F0",
   "theme_color": "#FF6B6B",
-  "categories": ["education", "kids"],
+  "categories": [
+    "education",
+    "kids"
+  ],
   "icons": [
     {
       "src": "icon-192.png",
@@ -27,6 +33,43 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "store/screenshots/2-hunts.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Choose a scavenger hunt"
+    },
+    {
+      "src": "store/screenshots/3-find-it.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Can you find a bird?"
+    },
+    {
+      "src": "store/screenshots/4-grownup-check.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "A grown-up confirms each find"
+    },
+    {
+      "src": "store/screenshots/6-hunt-progress.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Photos become stickers"
+    },
+    {
+      "src": "store/screenshots/7-sticker-book.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Your sticker book"
     }
   ]
 }

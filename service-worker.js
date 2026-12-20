@@ -1,8 +1,10 @@
-const CACHE_NAME = "tiny-explorers-v2";
+const CACHE_NAME = "tiny-explorers-v3";
 const ASSETS = [
   "./",
   "./index.html",
   "./explore.js",
+  "./privacy.html",
+  "./fonts/fredoka.woff2",
   "./manifest.json",
   "./icon-192.png",
   "./icon-512.png",

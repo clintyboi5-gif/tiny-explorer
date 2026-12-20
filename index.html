@@ -15,9 +15,12 @@
 <link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-192.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  @font-face{
+    font-family:'Fredoka'; font-style:normal; font-display:swap; font-weight:300 700;
+    src:url('fonts/fredoka.woff2') format('woff2-variations'), url('fonts/fredoka.woff2') format('woff2');
+  }
   :root{
     --cream:#FFF9F0;
     --ink:#3A3153;
@@ -221,6 +224,7 @@
   .big-btn.secondary{ background:#fff; color:var(--ink); box-shadow:0 5px 0 rgba(0,0,0,.12); }
   .big-btn.danger{ background:#fff; color:var(--coral-dark); border:2px solid var(--coral); box-shadow:none; font-size:17px; }
   .btn-row{ display:flex; gap:10px; }
+  .btn-row .big-btn{ padding:16px 8px; white-space:nowrap; font-size:18px; }
   .link-btn{ margin-top:12px; border:none; background:none; font-family:inherit; font-size:16px; color:#7A7191; cursor:pointer; }
   .sticker-pop{ font-size:120px; margin-top:8px; animation: stickerpop .6s cubic-bezier(.34,1.56,.64,1); }
   @keyframes stickerpop{ from{ transform:scale(0) rotate(-30deg);} to{ transform:scale(1) rotate(0);} }
@@ -331,6 +335,7 @@
       <p>🔒 <b>Private by design.</b> Photos your child takes are saved only on this device. Nothing is uploaded, and there are no accounts, ads or tracking.</p>
       <p>👋 After each photo, a grown-up taps <b>Yes!</b> to confirm the find and award the sticker.</p>
       <p id="photo-count"></p>
+      <p><a href="privacy.html" target="_blank" rel="noopener">Read the full privacy policy</a></p>
     </div>
     <button class="big-btn danger" id="delete-all">🗑️ Delete all photos</button>
   </div>
